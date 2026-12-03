@@ -14,6 +14,6 @@ Participantes:
 ## Como executar
 
 1. Instale as dependências: `pip install -r requirements.txt`
-2. Abra `resolucoes.ipynb` e execute todas as células em ordem (*Run All*).
+2. Abra `parte1.ipynb` (Primeira Parte) ou `parte2.ipynb` (Segunda Parte) e execute todas as células em ordem (*Run All*).
 
-O conjunto de dados da Questão 3 (`Zomato_Restauran_Dataset.csv`) fica na raiz do repositório.
+O conjunto de dados da Questão 3 da Primeira Parte (`Zomato_Restauran_Dataset.csv`) e a tabela da t-Student usada na Questão 6 da Segunda Parte (`tabela_t_student.csv`) ficam na raiz do repositório. Os bancos `normal_db.sqlite` e `correlacao_db.sqlite` são criados ao rodar a Segunda Parte.
